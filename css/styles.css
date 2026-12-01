@@ -223,3 +223,11 @@ color:var(--muted);display:flex;align-items:center;justify-content:center;border
 .pw-toggle:active{background:#eef3f9}
 .pw-toggle[aria-pressed="true"]{color:var(--navy)}
 .pw-toggle .icon{animation:pop .22s ease both}
+
+/* Troca de obra no cabeçalho */
+.ctx-btn{background:rgba(255,255,255,.14);border:0;color:#fff;border-radius:8px;padding:8px 10px;font-size:13px;display:flex;align-items:center;gap:6px;
+cursor:pointer;text-align:left;font-family:inherit}
+.ctx-btn span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ctx-btn .icon{width:16px;height:16px}
+.ctx-btn:active{background:rgba(255,255,255,.25)}
+.item[disabled]{cursor:not-allowed}
